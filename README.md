@@ -2,7 +2,7 @@
 
 A brief description of what this project does and who it's for
 
-# InsightFusion: AI-Powered E-commerce Data Analytics Platform
+# InsightFusion: E-commerce Data Analytics 
 
 ## 📌 Overview
 
